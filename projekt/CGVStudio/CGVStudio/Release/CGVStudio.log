@@ -1,0 +1,63 @@
+﻿  Aabb.cpp
+  Application.cpp
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\Ball.h(9,7): warning C4099: "GLFWwindow": Geben Sie den zuerst unter Verwendung von "struct" und jetzt unter Verwendung von "class" gesehenen Namen ein
+  (Quelldatei „../../src/Application.cpp“ wird kompiliert)
+      D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\CGVStudio\thirdparty\glfw\include\glfw\glfw3.h(789,16):
+      Siehe Deklaration von "GLFWwindow"
+  
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\Application.h(14,7): warning C4099: "GLFWwindow": Geben Sie den zuerst unter Verwendung von "struct" und jetzt unter Verwendung von "class" gesehenen Namen ein
+  (Quelldatei „../../src/Application.cpp“ wird kompiliert)
+      D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\CGVStudio\thirdparty\glfw\include\glfw\glfw3.h(789,16):
+      Siehe Deklaration von "GLFWwindow"
+  
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\Application.cpp(279,33): warning C4244: "=": Konvertierung von "double" in "float", möglicher Datenverlust
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\Application.cpp(281,33): warning C4244: "=": Konvertierung von "double" in "float", möglicher Datenverlust
+  Ball.cpp
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\Ball.h(9,7): warning C4099: "GLFWwindow": Geben Sie den zuerst unter Verwendung von "struct" und jetzt unter Verwendung von "class" gesehenen Namen ein
+  (Quelldatei „../../src/Ball.cpp“ wird kompiliert)
+      D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\CGVStudio\thirdparty\glfw\include\glfw\glfw3.h(789,16):
+      Siehe Deklaration von "GLFWwindow"
+  
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\Ball.cpp(119,22): warning C4244: "Initialisierung": Konvertierung von "double" in "float", möglicher Datenverlust
+  BaseModel.cpp
+  BaseShader.cpp
+  Camera.cpp
+  color.cpp
+  IndexBuffer.cpp
+  LavaModel.cpp
+  LavaShader.cpp
+  main.cpp
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\Ball.h(9,7): warning C4099: "GLFWwindow": Geben Sie den zuerst unter Verwendung von "struct" und jetzt unter Verwendung von "class" gesehenen Namen ein
+  (Quelldatei „../../src/main.cpp“ wird kompiliert)
+      D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\CGVStudio\thirdparty\glfw\include\glfw\glfw3.h(789,16):
+      Siehe Deklaration von "GLFWwindow"
+  
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\Application.h(14,7): warning C4099: "GLFWwindow": Geben Sie den zuerst unter Verwendung von "struct" und jetzt unter Verwendung von "class" gesehenen Namen ein
+  (Quelldatei „../../src/main.cpp“ wird kompiliert)
+      D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\CGVStudio\thirdparty\glfw\include\glfw\glfw3.h(789,16):
+      Siehe Deklaration von "GLFWwindow"
+  
+  Matrix.cpp
+  Model.cpp
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\Model.cpp(144,31): warning C4018: "<": Konflikt zwischen "signed" und "unsigned"
+  PhongShader.cpp
+  rgbimage.cpp
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\rgbimage.cpp(152,23): warning C4018: "<": Konflikt zwischen "signed" und "unsigned"
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\rgbimage.cpp(154,27): warning C4018: "<": Konflikt zwischen "signed" und "unsigned"
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\rgbimage.cpp(165,32): warning C4244: "=": Konvertierung von "double" in "float", möglicher Datenverlust
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\rgbimage.cpp(166,32): warning C4244: "=": Konvertierung von "double" in "float", möglicher Datenverlust
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\rgbimage.cpp(167,32): warning C4244: "=": Konvertierung von "double" in "float", möglicher Datenverlust
+  Terrain.cpp
+  TerrainShader.cpp
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\TerrainShader.cpp(10,28): warning C4305: "Argument": Verkürzung von "double" in "float"
+D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\src\TerrainShader.cpp(10,23): warning C4305: "Argument": Verkürzung von "double" in "float"
+  Texture.cpp
+  TriangleBoxModel.cpp
+  vector.cpp
+  Kompilieren...
+  VertexBuffer.cpp
+  Code wird generiert.
+  Previous IPDB not found, fall back to full compilation.
+  All 872 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Codegenerierung ist abgeschlossen.
+  CGVStudio.vcxproj -> D:\Semester4_5\Computergrafik\04_malozair_nalamaireh\CGVStudio\Release\CGVStudio.exe
